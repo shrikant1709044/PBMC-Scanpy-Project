@@ -1,0 +1,15 @@
+cell_type,CD16+ NK cells,Classical monocytes,DC1,DC2,MAIT cells,Megakaryocyte precursor,Megakaryocytes/platelets,Memory B cells,Naive B cells,Non-classical monocytes,Regulatory T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,pDC
+B cells,1,0,0,0,0,0,0,433,12,0,0,0,0,0,0,0,0
+CD4-like T cells,0,0,0,0,2,0,0,0,0,0,18,0,662,365,0,13,0
+CD8 T cells,0,0,0,0,0,0,0,0,0,0,0,345,11,0,0,2,0
+Classical monocytes,0,3042,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Conventional dendritic cells,0,2,14,148,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cytotoxic T cells,5,0,0,0,133,0,0,0,0,0,0,4,17,1,164,229,0
+FCGR3A+ monocytes,0,11,0,0,0,0,0,0,0,329,0,0,0,0,0,0,0
+GZMK+ effector-memory T cells,0,0,0,0,582,0,0,0,0,0,0,0,1,0,2,1,0
+Hematopoietic progenitor-like cells,0,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0,0
+NK cells,538,0,0,0,2,0,0,0,0,0,0,0,1,0,0,0,0
+Naive B cells,0,0,0,0,0,0,0,14,952,0,0,0,2,0,0,0,0
+Plasmacytoid dendritic cells,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,72
+Platelets,0,11,0,0,0,0,61,0,0,0,0,1,26,1,0,0,0
+T cells,35,0,0,0,0,0,0,0,0,0,170,8,1617,16,0,14,0

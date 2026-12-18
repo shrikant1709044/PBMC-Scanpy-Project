@@ -1,0 +1,5 @@
+Resolution,Number_of_Clusters,Smallest_Cluster,Largest_Cluster
+0.3,14,25,2147
+0.5,17,25,2105
+0.8,19,25,1159
+1.0,19,25,1179

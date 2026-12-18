@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Downloaded raw datasets
+data/*/raw/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Cached intermediate data
+notebooks/cache/
